@@ -1,0 +1,2 @@
+UDP server waiting on port 6000
+Got hello udp from ('127.0.0.1', 55847)
