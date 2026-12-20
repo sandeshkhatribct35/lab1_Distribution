@@ -132,7 +132,7 @@ java RmiClient
 
 ## Report
 
-The full practical report, including theory, code, screenshots, discussion, conclusion and the lab sheet's questions and answers, is at [report/Lab_1_Report.pdf](report/Lab_1_Report.pdf).
+The full practical report, including theory, code, screenshots, discussion and conclusion, is at [report/Lab_1_Report.pdf](report/Lab_1_Report.pdf).
 
 ## Notes
 
