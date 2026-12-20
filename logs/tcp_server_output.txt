@@ -1,0 +1,5 @@
+TCP server waiting on port 5000
+Connected: ('127.0.0.1', 36352)
+Connected: ('127.0.0.1', 36366)
+Closed: ('127.0.0.1', 36352)
+Closed: ('127.0.0.1', 36366)
